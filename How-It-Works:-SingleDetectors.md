@@ -1,1 +1,1 @@
-SingleDetectors are the one that can find patterns using one itemset.
+SingleDetector are the one that can find patterns using one itemset. Please use this class instead of MultiDetector as much as possible
