@@ -5,11 +5,13 @@ foreach cluster in Base
    leave only the transactions related to this cluster (`ClusterMatrix::optimizeMatrix`)
    check if this set of transaction is not in any precedent itemset
    save this transaction and cluster as a future itemset
+   
    foreach cluster' folowing this one
       if the transactions of cluster' are the same as an already saved futureitemset:
           add cluster' to the saved futureitemset
       else: add cluster' and it's transaction as a futureitemset
       #this way, we detect new futureitemsets and expand existing futureitemset
+   
    # a set of transactions can be contained in another one so we need to check that
    foreach futureitemset
        if it's transactions has an englobing set
