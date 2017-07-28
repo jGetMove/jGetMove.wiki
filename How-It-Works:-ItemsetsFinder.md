@@ -7,7 +7,7 @@ foreach cluster in Base
    check if this set of transaction is not in any precedent itemset
    
    # we try to find and expand futureitemset
-   foreach cluster' following cluster (including cluster)
+   foreach cluster' placed after cluster (including cluster)
       if the transactions of cluster' are the same as any in precedent itemsets 
           : go to next cluster'
 
