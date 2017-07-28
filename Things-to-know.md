@@ -19,7 +19,7 @@ This wiki will use a lot of words which have here a specific meaning.
 
 `Pattern` is a way to group behaviors of `Transaction`s across `Cluster`s (an `Itemset` is a `Pattern`).
 
-### Additionnal information
+## Additionnal information
 
 Contained in : `>`
 `Transaction`(s) > `Cluster`(s) > `Time`(s) > `Block`(s)
