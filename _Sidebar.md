@@ -3,7 +3,6 @@
 - [[Usage]]
 - How It Works
   - [[Presentation|How-It-Works:-Presentation]]
-  - [[I/O|How-It-Works:-IO]]
   - [[Storing Information|How-It-Works:-Storing-Information]]
     - [[Base|How-It-Works:-Storing-Information#base]]
     - [[DataBase|How-It-Works:-Storing-Information#database]]
