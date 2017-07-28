@@ -1,7 +1,7 @@
 - [[Home|https://github.com/jGetMove/jGetMove/wiki]]
 - [[The Theory]]
 - [[Usage]]
-- How It Works
+- The Magic
   - [[Presentation|How-It-Works:-Presentation]]
   - [[Storing Information|How-It-Works:-Storing-Information]]
     - [[Base|How-It-Works:-Storing-Information#base]]
