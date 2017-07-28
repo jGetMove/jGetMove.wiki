@@ -7,8 +7,8 @@
     - [[Base|How-It-Works:-Storing-Information#base]]
     - [[DataBase|How-It-Works:-Storing-Information#database]]
     - [[ClusterMatrix|How-It-Works:-Storing-Information#clustermatrix]]
-  - [[Solver|How-It-Works:-Solver]]
   - [[Data Structures|How-It-Works:-Data-Structures]]
+  - [[Solver|How-It-Works:-Solver]]
   - [[ItemsetsFinder|How-It-Works:-ItemsetsFinder]]
   - [[BlockMerger|How-It-Works:-BlockMerger]]
   - Detectors and patterns
