@@ -21,7 +21,7 @@ This wiki will use a lot of words which have here a specific meaning.
 
 ## Additionnal information
 
-Contained in : `>`
+Contained in : `>`  
 `Transaction`(s) > `Cluster`(s) > `Time`(s) > `Block`(s)
 
 > _Note_ : the wiki often refers as `Transaction`s' `Cluster`s even if it's basically `Cluster`s containing the `Transaction`.  
