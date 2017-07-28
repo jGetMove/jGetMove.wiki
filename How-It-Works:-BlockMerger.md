@@ -1,16 +1,17 @@
-BlockMerger have been created to answer to a basic and simple problem. When the data to analyse is too big, you need to find a way to divide it. That's why blocks exist. To enable a way to divide and save parts of the solution and be able to merge them all together.
+`BlockMerger` have been created to answer to a basic and simple problem. When the data to analyse is too big, you need to find a way to divide it. That's why blocks exists. To enable a way to divide and save parts of the solution and be able to merge them all together.
 
-To merge two blocs between them, we need to change the point of view of how we see blocks. Once created an itemset is within a block and contain Transaction. So in a way, it's quiet the same as a Cluster if we consider a Block as a Time.
+To merge two `Blocs` between them, we need to change the point of view of how we see it. Once created an `Itemset` is in a `Block` and has `Transactions`. So in a way, it's the same as a `Cluster` if we consider a `Block` as a `Time`.
 
-So we need to make an equivalence rule to be able to "transform" itemset to clusters and vice versa, idem for blocks and times.
+So we need to make an equivalence rule to be able to "transform" `Itemsets` to `Clusters` and vice versa, idem for `Blocks` and `Times`.
 
-Once done, we can't simply apply ItemsetsFinder on it. Because we don't have the relation between itemsetclusterized and it's cluster anymore. 
+Once done, we can't simply apply `ItemsetsFinder` on it. Because we don't have the relation between `transformedItemset` and it's `cluster` anymore. 
 
-When in ItemsetFinder, we needed to detect when the transactions were englobed, what we need to find now are the one that englobes the transactions the best. The "bestEnglober" is the one who has the least transactions while containing the one we have. Once we have the bestEnglober for each time. 
+When in `ItemsetsFinder`, we needed to detect what `Clusters` englobed the `Transactions`. What we need to find now are the one that englobes the `Transactions` the best. The `bestEnglober` is the one who has the least `Transactions` while containing the one we have.  
 
-To make it simple for each itemsetclusterized, there are maximum one itemsetclusterized per time(block).
+To make it simple for each `transformedItemset`, there is maximum one another `transformedItemset` per `Time`(`Block`).
 
-> _Note_ : it's because all the itemsets of a block are found, so if we found more than one, then that must mean that not all the itemsets were detected. that's why we also don't need to merge itemsets that are on the same time.
-> It's possible that there is no bestEnglober.
+> _Note_: it's because all the `Itemsets` of a `Block` are found, so if we found more than one `transformedItemset`, then that must mean that not all the itemsets were found. That's also why we don't need to merge itemsets that are on the same time.
 
-Once we found all the "supersets" (itemsets to merge together). We use the equivalence table to retrieve the data of the itemset and use it to create an itemset from the data in supersets (we basically merge itemsets together, now that we know which merge with which).
+> _Note2_: It's possible that there is no bestEnglober.
+
+Once we found all the "supersets" (itemsets to merge together). We use the equivalence table to retrieve the data of the `Itemset` and use it to create an `Itemset` from the data in `Supersets` (we basically merge itemsets together, now that we know which merge with which).
