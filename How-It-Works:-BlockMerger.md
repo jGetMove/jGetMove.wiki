@@ -4,7 +4,7 @@ To merge two `Blocs` between them, we need to change the point of view of how we
 
 So we need to make an equivalence rule to be able to "transform" `Itemsets` to `Clusters` and vice versa, idem for `Blocks` and `Times`.
 
-Once done, we can't simply apply `ItemsetsFinder` on it. Because we don't have the relation between `transformedItemset` and it's `cluster` anymore. 
+Once done, we can't simply apply `ItemsetsFinder` on it. Because we don't have the relation between `transformedItemset` and it's `Clusters` anymore. 
 
 When in `ItemsetsFinder`, we needed to detect what `Clusters` englobed the `Transactions`. What we need to find now are the one that englobes the `Transactions` the best. The `bestEnglober` is the one who has the least `Transactions` while containing the one we have.  
 
