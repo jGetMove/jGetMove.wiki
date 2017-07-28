@@ -5,12 +5,14 @@ The algorithm work this way :
 foreach cluster in Base
    leave only the transactions related to this cluster (`ClusterMatrix::optimizeMatrix`)
    check if this set of transaction is not in any precedent itemset
-   save this transaction and cluster as a futureitemset
    
    # we try to find and expand futureitemset
-   foreach cluster' folowing this one
-      if the transactions of cluster' are the same as an already saved futureitemset:
-          add cluster' to the saved futureitemset
+   foreach cluster' following cluster (including cluster)
+      if the transactions of cluster' are the same as any in precedent itemsets 
+          : go to next cluster'
+
+      if the transactions of cluster' are the same as an already saved futureitemset
+          : add cluster' to the saved futureitemset
       else: add cluster' and it's transaction as a futureitemset
       #this way, we detect new futureitemsets and expand existing futureitemset
    
