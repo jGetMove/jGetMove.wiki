@@ -1,0 +1,2 @@
+This class contains an incomplete part of Base.
+The main fuction is : `ClusterMatrix::optimizeMatrix` which simplifies it to keep only the clusters relative to a set of transactions (keeps only the cluster which contain any transaction of the set).
