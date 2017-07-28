@@ -19,7 +19,7 @@ foreach cluster in Base
    # a set of transactions can be contained in another one so we need to check that
    foreach futureitemset
        if it's transactions has an englobing set
-           add the clusters of the englobing set
+           : add the clusters of the englobing set
 
    # now we make sure that an itemset doesn't have two clusters of the same Time
    foreach futureitemset
