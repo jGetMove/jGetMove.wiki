@@ -1,1 +1,0 @@
-This is an extension of Base, allows to import the data from files (parsing and binding all of it).
