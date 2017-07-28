@@ -14,4 +14,6 @@ To make it simple for each `transformedItemset`, there is maximum one another `t
 
 > _Note2_: It's possible that there is no bestEnglober.
 
-Once we found all the "supersets" (itemsets to merge together). We use the equivalence table to retrieve the data of the `Itemset` and use it to create an `Itemset` from the data in `Supersets` (we basically merge itemsets together, now that we know which merge with which).
+> _Note3_: the equivalence setup and merging are not done by `BlockMerger` but by `Solver`, it's here for concision and to help understanding the logic.
+
+Once we found all the `supersets` (itemsets to merge together). We use the equivalence table to retrieve the data of the `Itemset` and use it to create an `Itemset` from the data in `Supersets` (we basically merge itemsets together, now that we know which merge with which).
