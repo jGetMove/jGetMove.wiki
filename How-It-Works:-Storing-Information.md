@@ -25,4 +25,5 @@ This is an extension of Base, allows to import the data from files (parsing and 
 ## ClusterMatrix
 
 Is made to be dynamically changed. The goal is to minimize the informations to keep only the necessary ones.
-The main fuction is : `ClusterMatrix::optimizeMatrix` which simplifies it to keep only the clusters relative to a set of transactions (keeps only the cluster which contain any transaction of the set).
+
+The main fuction is : `ClusterMatrix::optimizeMatrix` which keeps only the clusters which contain any transaction of the set.
