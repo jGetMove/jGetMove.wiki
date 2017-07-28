@@ -1,0 +1,1 @@
+SingleDetectors are the one that can find patterns using one itemset.
