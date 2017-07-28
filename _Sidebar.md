@@ -1,4 +1,4 @@
 - [[Home|https://github.com/jGetMove/jGetMove/wiki]]
-- [[Things To Know|Things-To-Know]]
+- [[The Theory]]
 - How It Works
   - [[Presentation|How-It-Works:-Presentation]]
