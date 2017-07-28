@@ -7,6 +7,7 @@
     - [[Base|How-It-Works:-Storing-Information#base]]
     - [[DataBase|How-It-Works:-Storing-Information#database]]
     - [[ClusterMatrix|How-It-Works:-Storing-Information#clustermatrix]]
+  - [[Solver|How-It-Works:-Solver]]
   - [[Data Structures|How-It-Works:-Data-Structures]]
   - [[ItemsetsFinder|How-It-Works:-ItemsetsFinder]]
   - [[BlockMerger|How-It-Works:-BlockMerger]]
@@ -18,5 +19,4 @@
       - [[Convergent|How-It-Works:-Convergent]]
       - [[Divergent|How-It-Works:-Divergent]]
       - [[GroupPattern|How-It-Works:-GroupPattern]]
-  - [[Solver|How-It-Works:-Solver]]
 - How to [[Debug]]
