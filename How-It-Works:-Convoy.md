@@ -1,0 +1,1 @@
+To find a convoy in an itemset, we need to search searching for intervals of continuous times (intervals that don't jump any time).
