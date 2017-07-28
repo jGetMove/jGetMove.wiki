@@ -1,5 +1,6 @@
 To find Itemsets, `OptimizedItemsetsFinder` will iterate over all the cluster of the `Base`.
 
+The algorithm work this way :
 ```
 foreach cluster in Base
    leave only the transactions related to this cluster (`ClusterMatrix::optimizeMatrix`)
@@ -23,3 +24,5 @@ foreach cluster in Base
        foreach path created
            save futureItemset as an itemset
 ```
+
+It produces an array of itemsets which can be used directy while detecting patterns or when merging blocks
